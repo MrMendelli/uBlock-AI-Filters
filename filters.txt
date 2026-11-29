@@ -21,6 +21,11 @@ acrobat.adobe.com##li.ContextMenu__contextMenuItem___65IVh.spectrum-Menu-item:nt
 ! Open generative summary context menu item
 acrobat.adobe.com##li.ContextMenu__contextMenuItem___65IVh.spectrum-Menu-item:nth-of-type(4)
 
+! https://www.artstation.com
+! Sidebar Ad banner
+www.artstation.com##.ng-star-inserted.d-md-block.d-none.support-artstation
+www.artstation.com##.d-md-block.d-none.support-artstation
+
 ! B -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ! C -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -64,6 +69,8 @@ duckduckgo.com##section.sideMenu_section__qPsAX > div
 duckduckgo.com##.hoUWqHNnn8Kv_pLhPzPQ.wbUB0U7KMDyukXtzMd8Y
 ! Search Assist
 duckduckgo.com##li.L6fj2A3X2mfJl5kE8caF
+! Dearch Assist button
+duckduckgo.com##.ofDl_1VxUG_EKc3b9E3x.XvPRmQVeIoCP5lQhICTv > li:nth-of-type(1)
 
 ! E -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -74,6 +81,21 @@ duckduckgo.com##li.L6fj2A3X2mfJl5kE8caF
 www.facebook.com##li.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-li:nth-of-type(2)
 ! Chat with AIs sidebar button
 www.facebook.com##li.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-li:nth-of-type(12)
+! Reels sidebar button
+www.facebook.com##li.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-li:nth-of-type(7)
+! Ray-Ban Meta sidebar button
+www.facebook.com##li.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-li:nth-of-type(20)
+! Groups sidebar button
+www.facebook.com##li.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-li:nth-of-type(6)
+! Reels tab
+www.facebook.com##li.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-li:nth-of-type(3)
+! Groups tab
+www.facebook.com##li.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-li:nth-of-type(5)
+! Group suggestions feed
+www.facebook.com##div.x1lliihq:nth-of-type(6)
+www.facebook.com##.xquyuld.x10wlt62.x6ikm8r.xh8yej3.x9f619.xau1kf4.x1vsv7so.x1dmpuos.xw5cjc7.x1jx94hy.x1ja2u2z.x1n2onr6 .xh8yej3.x1n2onr6.x78zum5.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-div
+! Stories feed bar (top)
+www.facebook.com##.x1v0nzow.x1ceravr.xgmub6v.x193iq5w
 ! AI post suggestions
 www.facebook.com##.x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-div > .x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-div > .x1c1uobl.x18d9i69.xyri2b.xexx8yu.x1lziwak.xat24cr.x14z9mp.xdj266r.html-div > .x1ja2u2z.x1n2onr6.x9f619
 
@@ -94,6 +116,8 @@ github.com##li.prc-ActionList-ActionListItem-So4vC:nth-of-type(14)
 github.com##div.react-code-size-details-in-header
 ! Ask button (Copilot)
 github.com##.ChatInput-module__mode__NL1lh
+! Copilot bridge button
+github.com##li.prc-ActionList-ActionListItem-So4vC:nth-of-type(1)
 
 ! https://www.google.com
 ! AI mode search
@@ -102,10 +126,22 @@ www.google.com##.dRYYxd.fM33ce
 ! AI Overview
 www.google.com##.dRpWwb.M8OgIe.bzXtMb
 www.google.com##.YzCcne
-! AI Mode tab 
+! AI Mode tab
 www.google.com##.olrp5b
+! Products button
+www.google.com###gbwa
 ! AI mode prompt
 www.google.com##.vKW4md.SNco2.GJyMZe.Y5Ip8c.VDgVie.vSyRff
+! Create images button
+www.google.com##div.jLddNe:nth-of-type(1)
+! Brainstorm button
+www.google.com##div.jLddNe:nth-of-type(3)
+! Gemini search overview banner
+www.google.com##promo-middle-slot
+
+! Nov 28, 2026 https://www.google.com/maps
+! Ask Maps button
+www.google.com##.ez0iv.r7qTbd.UfQUEb.fontLabelMedium.wR3cXd
 
 ! H -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -133,6 +169,12 @@ learn.microsoft.com##.site-header-panel-cards > li:nth-of-type(2)
 
 ! M -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+! https://mail.yahoo.com
+! Overlay popup
+mail.yahoo.com###modal-outer
+! Go ad-free button
+mail.yahoo.com###ybar-inserted-content
+
 ! N -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ! https://www.newegg.com
@@ -142,6 +184,8 @@ www.newegg.com##.ask-assistant
 www.newegg.com##.floating-robot
 ! AI chatbot button
 secure.newegg.com##.floating-robot
+! Celeste menu button
+||c1.neweggimages.com/WebResource/Themes/Nest/images/header/d9-shop-with-celeste.svg$image
 
 ! O -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -150,6 +194,14 @@ secure.newegg.com##.floating-robot
 ! Q -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ! R -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+! https://www.reddit.com
+! Reddit Pro sidebar button
+www.reddit.com##faceplate-tracker:nth-of-type(4)
+! Advertise sidebar button
+www.reddit.com##faceplate-tracker:nth-of-type(2)
+! Advertise button
+www.reddit.com###advertise-button
 
 ! https://www.rubyevents.org
 ! AI summary
@@ -176,6 +228,8 @@ stackoverflow.com###nav-askstack
 x.com##.r-1wtj0ep.r-1cmwbt1.r-18u37iz.r-1awozwy.css-175oi2r > .r-1h0z5md.r-18u37iz.css-175oi2r
 ! Sidebar (Grok)
 x.com##a.r-1loqt21.r-1ny4l3l.r-13qz1uu.r-cnw61z.r-1habvwh.r-16y2uox.r-eqz5dr.r-6koalj.css-175oi2r:nth-of-type(6)
+! Sidebar (Premium button)
+x.com##a.r-1loqt21.r-1ny4l3l.r-13qz1uu.r-cnw61z.r-1habvwh.r-16y2uox.r-eqz5dr.r-6koalj.css-175oi2r:nth-of-type(9)
 ! Grok chat buton
 x.com##.r-1s5hh6x.r-bnwqim.r-1jte41z.r-hvns9x.r-1rtiivn.r-6gpygo.r-173mn98.r-633pao.css-175oi2r
 x.com##div.r-12vffkv.css-175oi2r:nth-of-type(1) > .r-12vffkv.css-175oi2r > .r-bnwqim.r-1va2g9v.r-6gpygo.r-173mn98.r-633pao.css-175oi2r
@@ -186,15 +240,31 @@ x.com##div.r-12vffkv.css-175oi2r:nth-of-type(1) > .r-12vffkv.css-175oi2r > .r-bn
 ! Yandex.ai button
 yandex.com##a.HeaderNav-Item.HeaderNav-Tab:nth-of-type(2)
 
+! https://www.yeti.com
+! AI guide menu button
+www.yeti.com##.navigation-util-links-list > div:nth-of-type(1)
+! Ask Ranger group box
+www.yeti.com##.syntheum-product-store-associate-cta
+
 ! https://www.youtube.com
 ! AI Ask button
+! www.youtube.com###flexible-item-buttons > yt-button-view-model.ytd-menu-renderer:nth-of-type(1)
 www.youtube.com##yt-button-view-model.ytd-menu-renderer:nth-of-type(2)
 ! AI Ask footer
 www.youtube.com##.ytVideoDescriptionYouchatSectionViewModelHost
+! Auto-play button
+www.youtube.com##.delhi-fast-follow-autonav-toggle.ytp-autonav-toggle.ytp-button
+! Homepage (YouTube Playables)
+www.youtube.com##ytd-rich-section-renderer.ytd-rich-grid-renderer.style-scope
+! Homepage (Looking for Something Different?)
+www.youtube.com##.ytd-feed-nudge-renderer.style-scope
 ! Video description AI summary
 www.youtube.com##.ytd-expandable-metadata-renderer.style-scope
 ! Ask YouTube search button
 www.youtube.com##.ytSearchboxComponentInputBoxAlignFocused.ytSearchboxComponentInputBoxUnified.ytSearchboxComponentInputBoxDark.ytSearchboxComponentInputBox > div
+www.youtube.com##yt-chip-cloud-chip-renderer.yt-chip-cloud-renderer.style-scope:nth-of-type(1)
+! Try Premium sidebar banner
+www.youtube.com##ytd-statement-banner-renderer.ytd-item-section-renderer.style-scope
 
 ! Z -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
