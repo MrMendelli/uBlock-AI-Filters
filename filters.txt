@@ -206,10 +206,8 @@ secure.newegg.com##.floating-robot
 ! https://www.reddit.com
 ! Reddit Pro sidebar button
 www.reddit.com##faceplate-tracker:nth-of-type(4)
-! Advertise sidebar button
-www.reddit.com##faceplate-tracker:nth-of-type(2)
-! Advertise button
-www.reddit.com###advertise-button
+! Ask toolbar button
+www.reddit.com###search-results-page-tab-ai_search
 
 ! https://www.rubyevents.org
 ! AI summary
