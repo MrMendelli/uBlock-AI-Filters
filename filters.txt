@@ -117,7 +117,7 @@ github.com##div.react-code-size-details-in-header
 ! Ask button (Copilot)
 github.com##.ChatInput-module__mode__NL1lh
 ! Copilot bridge button
-github.com##li.prc-ActionList-ActionListItem-So4vC:nth-of-type(1)
+!github.com##li.prc-ActionList-ActionListItem-So4vC:nth-of-type(1)
 
 ! https://www.google.com
 ! AI mode search
